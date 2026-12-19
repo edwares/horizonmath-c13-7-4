@@ -973,11 +973,6 @@
       "sha256": "5202b0e664e2ddef7860a488afecad623e7cca42e06d2217d4ea648d4ff9cecb"
     },
     {
-      "bytes": 156938,
-      "path": "results/pilot-screening-v0.1.0/classes/class04.screening.manifest.json",
-      "sha256": "205d6d14da012a1a8694fc640151b50f7cd0d73fb941430e72299241e9bced52"
-    },
-    {
       "bytes": 704092,
       "path": "results/pilot-screening-v0.1.0/classes/class04/degree-profiles.jsonl.gz",
       "sha256": "58868716d16be2b346eb968fd20ad3c1deccc28607213f33e86491b5ca1b45c3"
@@ -988,9 +983,9 @@
       "sha256": "e93f69f1cc0f76f6cb08c84054a2b8c0d99127c4c31c172793eaf42e30795546"
     },
     {
-      "bytes": 273054,
-      "path": "results/pilot-screening-v0.1.0/classes/class59.screening.manifest.json",
-      "sha256": "c05255cdac2932b9b0423a6cb0e04bd3f621955406f5ac85aafa9ae7bd270668"
+      "bytes": 156938,
+      "path": "results/pilot-screening-v0.1.0/classes/class04.screening.manifest.json",
+      "sha256": "205d6d14da012a1a8694fc640151b50f7cd0d73fb941430e72299241e9bced52"
     },
     {
       "bytes": 1304627,
@@ -1003,9 +998,9 @@
       "sha256": "ea012437c213d174e6e5c86eacc457ec4ddadec7fc95019143bb1c1992ef8648"
     },
     {
-      "bytes": 13428,
-      "path": "results/pilot-screening-v0.1.0/classes/class68.screening.manifest.json",
-      "sha256": "d5a20f382e811cc80d4f3715d0658816be7e081321b87ac994037cbf7c50d626"
+      "bytes": 273054,
+      "path": "results/pilot-screening-v0.1.0/classes/class59.screening.manifest.json",
+      "sha256": "c05255cdac2932b9b0423a6cb0e04bd3f621955406f5ac85aafa9ae7bd270668"
     },
     {
       "bytes": 16859,
@@ -1016,6 +1011,11 @@
       "bytes": 9030,
       "path": "results/pilot-screening-v0.1.0/classes/class68/exact-minimum-sets.jsonl.gz",
       "sha256": "a21e8d19b54050572b989defb5030fe9f0e6291cb9b3a10ba4f13bb406825d6f"
+    },
+    {
+      "bytes": 13428,
+      "path": "results/pilot-screening-v0.1.0/classes/class68.screening.manifest.json",
+      "sha256": "d5a20f382e811cc80d4f3715d0658816be7e081321b87ac994037cbf7c50d626"
     },
     {
       "bytes": 523,
