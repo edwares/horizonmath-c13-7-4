@@ -1,0 +1,66 @@
+{
+  "archive": {
+    "bytes": 220036530,
+    "filename": "C13_class67_formal_checkpoint_2026-08-20.zip",
+    "sha256": "0a928cb3ec80fca61e3453257adc566d82b33d40885d548e609cc36e4307f214"
+  },
+  "archive_member_count_verified": 8391,
+  "archive_parts": [
+    {
+      "bytes": 150000000,
+      "filename": "C13_class67_formal_checkpoint_2026-08-20.zip.part0",
+      "sha256": "934d95754bfeea720d1d70257b7ee2fc3e019382302a3bf8fb8d5ced4b397d2e"
+    },
+    {
+      "bytes": 70036530,
+      "filename": "C13_class67_formal_checkpoint_2026-08-20.zip.part1",
+      "sha256": "8aab2c456c6f0e845caa470bdddad4bb38fc9bb9074e9b3708d32eee75460458"
+    }
+  ],
+  "class_index": 67,
+  "closure_manifest": {
+    "path": "class67-formal-closure.json",
+    "sha256": "9a81e2842e9d141c0e2b2d45577a2ddfc19e0647848acc76508fd3795f6d0e06"
+  },
+  "concatenation_order": [
+    "C13_class67_formal_checkpoint_2026-08-20.zip.part0",
+    "C13_class67_formal_checkpoint_2026-08-20.zip.part1"
+  ],
+  "original_closure_manifest": {
+    "path": "class67-original-closure.json",
+    "sha256": "eff0091033f5f8ccbca949ed5fad81c544721317a90404f3ba209916b0756977"
+  },
+  "proof_partition": {
+    "direct_root_farkas": 841,
+    "exact_minimum_sets": 130,
+    "integrality_pair_cuts_then_root_farkas": 242,
+    "retained_candidate_orbits": 48,
+    "root_pruned_candidate_orbits": 42,
+    "split_tree_farkas": 17,
+    "verified_profiles": 1100
+  },
+  "recovery_replay": {
+    "archive": {
+      "bytes": 956993,
+      "filename": "C13_class67_reverification_2026-12-19.zip",
+      "sha256": "f29321e55418a9082fe6df759c8ae390c12c58d6b5bf7fda9be949c7e86b238e"
+    },
+    "summary_path": "recovery-replay.summary.json",
+    "summary_sha256": "2a7af2f41cddd6e6089da71fcd35da8c0e81098605f2536dedf871eb76a1676c"
+  },
+  "schema_version": "horizonmath.formal-checkpoint-reference.v1",
+  "scope": "Repository records this class only; other external checkpoints not audited.",
+  "source_snapshot": {
+    "included_in_archive": [
+      "source/src/",
+      "source/scripts/",
+      "source/tests/",
+      "source/pyproject.toml"
+    ]
+  },
+  "status": "VERIFIED_UNSAT_CLASS_67",
+  "verifier": {
+    "required_flag": "--requireUnsat",
+    "wheel_sha256": "3844f3b416c870f6ef96fc737125e4ec97b6cfd1c4d1726a2bc158626c77b369"
+  }
+}

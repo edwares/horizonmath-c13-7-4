@@ -1,6 +1,6 @@
 # Research status
 
-Status date: 2026-08-08 UTC
+Status date: 2026-12-19 UTC
 
 ## Claims currently supported
 
@@ -122,6 +122,37 @@ See
 [`docs/CLASS63_FORMAL_CERTIFICATION_V0.1.0.md`](docs/CLASS63_FORMAL_CERTIFICATION_V0.1.0.md)
 for the proof and checkpoint details.
 
+### Formal class-67 elimination
+
+The August 20, 2026 immutable class-67 checkpoint was recovered on December
+19, 2026. Its split archive was reconstructed with every part and archive
+SHA-256 matching the original reconstruction ledger. All 8,391 inventoried
+members passed their byte-count and SHA-256 checks.
+
+Class 67 has 90 candidate minimum-point four-set orbits. The 42 exact
+root-pruned orbits leave 48 retained orbits, which expand to 130 exact
+minimum-set orbits and 1,100 degree profiles. All 1,100 profile proofs
+are covered: 841 direct root-Farkas, 242 integral pair-cut/Farkas,
+and 17 exact split-tree/Farkas.
+
+An independent recovery audit matched the labeled link, automorphism group,
+and candidate partition to the checked-in structural census; independently
+reconstructed all 90 candidate OPBs; audited all 42 exact root certificates;
+and freshly replayed all 42 root and 1,100 profile proofs with the pinned
+VeriPB wheel and `--requireUnsat`. The class-level closure was independently
+recomputed from the archived structural and proof data plus fresh
+verification records. Four old verification-manifest references were absent from the
+archive; the relevant four proofs were among the successful fresh replays.
+The new closure uses only the complete fresh verification records and
+matches the original logical coverage.
+
+The checked-in fresh closure is
+`results/class67-formal-certification-v0.1.0/class67-formal-closure.json`,
+SHA-256 `9a81e2842e9d141c0e2b2d45577a2ddfc19e0647848acc76508fd3795f6d0e06`.
+The original closure is preserved separately.
+See [Class-67 certification](docs/CLASS67_FORMAL_CERTIFICATION_V0.1.0.md)
+for the archive references, replay evidence, and claim boundary.
+
 ### Classification and numbering
 
 The catalog audit enumerates all 21,952 Figure 1 completions, finds exactly 67
@@ -156,8 +187,10 @@ pilot through complete formal elimination.
 
 Classes 4 and 59 have the previously recorded solver-free exact-minimum-set and
 degree-profile screening data. They have **not** been formally eliminated.
-The other 61 currently unresolved classes have the all-68 structural census
-but no class-level formal elimination.
+The other 60 classes not closed in this repository have the all-68 structural
+census. External checkpoints have not all been reconciled against the
+repository; this is a repository scope statement, not a claim that those
+classes have never been certified elsewhere.
 
 ### Class-68 exact root-LP checkpoint and formal verification
 
@@ -232,6 +265,7 @@ the root-LP stage rather than as the current class-68 status.
 | Link class 48 | **`VERIFIED_UNSAT_CLASS_48` / FORMALLY ELIMINATED** |
 | Link class 50 | **`VERIFIED_UNSAT_CLASS_50` / FORMALLY ELIMINATED** |
 | Link class 63 | **`VERIFIED_UNSAT_CLASS_63` / FORMALLY ELIMINATED** |
+| Link class 67 | **`VERIFIED_UNSAT_CLASS_67` / FORMALLY ELIMINATED** (recovered and freshly replayed) |
 | Class-4 and class-59 formulas / root LP / solver / proof | `NOT_STARTED` |
 | Class-52 enumeration/regression | `ENUMERATED` |
 | Class-52 corrected formulas | `FORMULAS_GENERATED` 30/30 |
@@ -240,22 +274,20 @@ the root-LP stage rather than as the current class-68 status.
 | Fresh class-52 candidate screens | 19 `VERIFIED_UNSAT`, 7 `TIMEOUT` |
 | Fresh whole-case exclusions | 17 `SOLVER_UNSAT` |
 | Fresh early-profile exclusions | 87 `SOLVER_UNSAT` |
-| Formally eliminated link classes | **5/68: 48, 50, 52, 63, and 68** |
-| Remaining link classes | **63** |
+| Formally eliminated link classes recorded here | **6/68: 48, 50, 52, 63, 67, and 68** |
+| Link classes not formally closed in this repository | **62** |
 | Global \(C(13,7,4)=30\) claim | **Not authorized** |
 
 ## Claim boundary
 
-The project now has five fully eliminated link classes: 48, 50, 52, 63, and 68. This is a
-strictly stronger project state than the earlier direct-containment checkpoint,
-but it is not the global covering-number theorem. A proof of
-\(C(13,7,4)=30\) still requires formal elimination of the remaining 63 link
-classes or a stronger exhaustive argument that closes them collectively.
+This repository now records six fully eliminated link classes: 48, 50, 52, 63, 67, and 68.
+This is not the global covering-number theorem. A proof of
+\(C(13,7,4)=30\) still requires accounting for every link class with formal
+elimination or a stronger exhaustive argument.
 
 ## Next gate
 
-Use the audited all-68 census and the exact proof machinery demonstrated on
-class 68 to choose and attack the next unresolved link class. Classes 4 and 59
-already have pilot-profile material and are natural comparison points, but no
-future elimination is to be claimed without the same exact-certificate and
-verification gate.
+Reconcile later external checkpoint archives before allocating new solver
+work. Then use the audited census and measured post-pruning proof workload
+to select the next genuinely unresolved class. No elimination is to be
+claimed without the same exact-certificate and verification gate.

@@ -23,19 +23,19 @@
       "sha256": "e2b6be8567c372b63e4b5bd59d82042f04aa0bf7212b8ed50c67d2772c1d2ca0"
     },
     {
-      "bytes": 4911,
+      "bytes": 6422,
       "path": "ARTIFACTS.md",
-      "sha256": "e8aa268ad98cda5f06a41bff9ed81ab626e5903e19d93ea4157fd0e25aff909c"
+      "sha256": "f5f0f59163d38cf1eddd8259e4e67074eb2527b634b175c79b2b05c1ad58545e"
     },
     {
-      "bytes": 13839,
+      "bytes": 14621,
       "path": "README.md",
-      "sha256": "6b533f9ba0cbca61c1ef6591510e46f5b8a9442831be49573e51317092386560"
+      "sha256": "c45de7f99c01a528d2b7b6c72c82b2bbdc211e0d31b4ff1e0e9d4df6e9310f6b"
     },
     {
-      "bytes": 12436,
+      "bytes": 14298,
       "path": "STATUS.md",
-      "sha256": "155bea40dc67ac1890a299fea592e0bfcb9605c42118b535040267d33ba0bf94"
+      "sha256": "11b06de0a1bf0d68a38f3f1cd1d9a058334e059f01b836d59f189c7ef6769aae"
     },
     {
       "bytes": 5028,
@@ -156,6 +156,11 @@
       "bytes": 3577,
       "path": "docs/CLASS63_FORMAL_CERTIFICATION_V0.1.0.md",
       "sha256": "a0137ca7ba155a1d5ec3f32534da1c914f9efd1a3f0194b64a8ae9e12c4d1461"
+    },
+    {
+      "bytes": 4455,
+      "path": "docs/CLASS67_FORMAL_CERTIFICATION_V0.1.0.md",
+      "sha256": "1a8890b33a55a53c84dfe9886ed65897361505a05c782289749494aa2623fa2b"
     },
     {
       "bytes": 5916,
@@ -396,6 +401,36 @@
       "bytes": 25067,
       "path": "results/class63-formal-certification-v0.1.0/class63-formal-closure.json",
       "sha256": "09be1a62500c132bd5462c8d0ab9d312bbd79e62492ced275e81e2823b346f32"
+    },
+    {
+      "bytes": 452,
+      "path": "results/class67-formal-certification-v0.1.0/SHA256SUMS",
+      "sha256": "1dac8c096dc6bfe491aa9e231b7f058413ea70ef2a3dcdcbd84c62ba56193974"
+    },
+    {
+      "bytes": 1654,
+      "path": "results/class67-formal-certification-v0.1.0/STATUS.md",
+      "sha256": "1ce02874486b1072a6b82eb0930d9381f111bdecad55b666105ac4ca8033886b"
+    },
+    {
+      "bytes": 2273,
+      "path": "results/class67-formal-certification-v0.1.0/checkpoint.manifest.json",
+      "sha256": "80f109a3048b2b45f52e37c3d8b78c592e6abe9f1bb1d5dac345f7ff1963465b"
+    },
+    {
+      "bytes": 37919,
+      "path": "results/class67-formal-certification-v0.1.0/class67-formal-closure.json",
+      "sha256": "9a81e2842e9d141c0e2b2d45577a2ddfc19e0647848acc76508fd3795f6d0e06"
+    },
+    {
+      "bytes": 38197,
+      "path": "results/class67-formal-certification-v0.1.0/class67-original-closure.json",
+      "sha256": "eff0091033f5f8ccbca949ed5fad81c544721317a90404f3ba209916b0756977"
+    },
+    {
+      "bytes": 7063,
+      "path": "results/class67-formal-certification-v0.1.0/recovery-replay.summary.json",
+      "sha256": "2a7af2f41cddd6e6089da71fcd35da8c0e81098605f2536dedf871eb76a1676c"
     },
     {
       "bytes": 3271,
@@ -2033,6 +2068,11 @@
       "sha256": "ae4b3a8e10561ae1045d9b588748efde9491bfcff6873274501c46f66b7f52ee"
     },
     {
+      "bytes": 4146,
+      "path": "tests/test_class67_checkpoint.py",
+      "sha256": "9972f2525024321874137f36c7cdd9bf80cf959bfe4063ab08785b3730849058"
+    },
+    {
       "bytes": 13543,
       "path": "tests/test_direct_containment.py",
       "sha256": "0516627af3bcbd42dba46b5d189d500cf0c4fcad2c7bc561517832050cdfffad"
@@ -2089,7 +2129,7 @@
   "schema_version": "horizonmath.source-tree-manifest.v1",
   "status": "AUDITED_CHECKPOINT",
   "summary": {
-    "file_count": 414,
-    "total_bytes": 25969089
+    "file_count": 422,
+    "total_bytes": 26069403
   }
 }
