@@ -6,7 +6,7 @@ code and provenance for turning a labeled minimum \(C(12,6,3)\) link into
 auditable structural data, screened cases, corrected pseudo-Boolean formulas,
 and—where available—formally verified UNSAT certificates.
 
-Five link classes are now formally eliminated:
+Six link classes are recorded as formally eliminated in this repository:
 
 - class 48: [formal certification status](results/class48-formal-certification-v0.1.0/STATUS.md)
   and [class-level closure manifest](results/class48-formal-certification-v0.1.0/class48-formal-closure.json);
@@ -16,6 +16,8 @@ Five link classes are now formally eliminated:
   and [Zenodo DOI](https://doi.org/10.5281/zenodo.21660461);
 - class 63: [formal certification status](results/class63-formal-certification-v0.1.0/STATUS.md)
   and [class-level closure manifest](results/class63-formal-certification-v0.1.0/class63-formal-closure.json);
+- class 67: [formal certification status](results/class67-formal-certification-v0.1.0/STATUS.md)
+  and [class-level closure manifest](results/class67-formal-certification-v0.1.0/class67-formal-closure.json);
 - class 68: [formal certification status](results/class68-formal-certification-v0.1.0/STATUS.md)
   and [class-level closure manifest](results/class68-formal-certification-v0.1.0/class68-formal-closure.json).
 
@@ -33,6 +35,7 @@ This repository does not claim that \(C(13,7,4)=30\).
 | Class-48 formal closure | 35/35 candidate orbits formally covered; 675/675 retained degree profiles VeriPB `VERIFIED_UNSAT`; class-level status `VERIFIED_UNSAT_CLASS_48` |
 | Class-50 formal closure | 35/35 candidate orbits formally covered; 1508/1508 retained degree profiles VeriPB `VERIFIED_UNSAT`; class-level status `VERIFIED_UNSAT_CLASS_50` |
 | Class-63 formal closure | 58/58 candidate orbits formally covered; 460/460 retained degree profiles VeriPB `VERIFIED_UNSAT`; class-level status `VERIFIED_UNSAT_CLASS_63` |
+| Class-67 formal closure | 90/90 candidate orbits formally covered; 1100/1100 retained profiles VeriPB `VERIFIED_UNSAT`; recovered August 20 checkpoint and fresh December 19 replay |
 | Class-68 candidate formulas | 12/12 native OPBs generated; all 6,816 serialized rows independently reconstructed and matched |
 | Class-68 direct containment | 33,780 lower/upper row pairs scanned; 14,284 support containments; zero strict contradictions; all 12 formulas survive |
 | Class-68 exact root LP | 6 exact rational LP witnesses; 6 exact integer Farkas contradictions; independent exact audit passed 12/12 |
@@ -45,8 +48,8 @@ This repository does not claim that \(C(13,7,4)=30\).
 | Published class-52 certificates | 30/30 `VERIFIED_UNSAT` with VeriPB `--requireUnsat` |
 | Fresh candidate-orbit certificates | 19 `VERIFIED_UNSAT`; 7 `TIMEOUT` |
 | Fresh downstream class-52 chain | 17 whole-case and 87 early-profile exclusions remain `SOLVER_UNSAT` only |
-| Formally eliminated link classes | 5/68: classes 48, 50, 52, 63, and 68 |
-| Remaining link classes | 63 require formal elimination or a stronger collective argument |
+| Formally eliminated link classes recorded here | 6/68: classes 48, 50, 52, 63, 67, and 68 |
+| Link classes not formally closed in this repository | 62; reconcile any external checkpoints before starting new campaigns |
 | Global covering number | Not proved; no claim that \(C(13,7,4)=30\) |
 
 The published class-52 result and the current reconstructed pipeline have
@@ -98,10 +101,12 @@ No case is silently discarded, and `SOLVER_UNSAT` is never treated as
 | `results/class48-formal-certification-v0.1.0/` | Checked-in class-48 closure/status records proving exact coverage of all 35 candidate orbits |
 | `results/class50-formal-certification-v0.1.0/` | Checked-in class-50 closure/status records proving exact coverage of all 35 candidate orbits |
 | `results/class63-formal-certification-v0.1.0/` | Checked-in class-63 closure/status records proving exact coverage of all 58 candidate orbits |
+| `results/class67-formal-certification-v0.1.0/` | Recovered class-67 closure, archive reference, and fresh replay audit |
 | `results/class68-formal-certification-v0.1.0/` | Checked-in class-68 closure/status records proving exact coverage of all 12 candidate orbits |
 | `docs/CLASS48_FORMAL_CERTIFICATION_V0.1.0.md` | Formal class-48 result, proof routes, verifier gate, hashes, and claim boundary |
 | `docs/CLASS50_FORMAL_CERTIFICATION_V0.1.0.md` | Formal class-50 result, proof routes, verifier gate, hashes, and claim boundary |
 | `docs/CLASS63_FORMAL_CERTIFICATION_V0.1.0.md` | Formal class-63 result, proof routes, verifier gate, hashes, and claim boundary |
+| `docs/CLASS67_FORMAL_CERTIFICATION_V0.1.0.md` | Class-67 certification and independent recovery/replay audit |
 | `docs/CLASS68_FORMAL_CERTIFICATION_V0.1.0.md` | Formal class-68 result, proof routes, verifier gate, hashes, and claim boundary |
 | `ARTIFACTS.md` | Hashes and roles of the immutable checkpoint packages |
 | `SOURCE_MANIFEST.json` | Deterministic SHA-256 inventory of the source checkpoint |
@@ -268,9 +273,9 @@ python scripts/build_source_manifest.py --check
 Class 68 has advanced beyond the historical direct-containment checkpoint and
 is now formally eliminated: all 12 candidate orbits are covered by exact
 proofs accepted by VeriPB with `--requireUnsat`, and the class-level closure
-audit passes. Together with the class-48, class-50, and class-63
-certifications and the separately published class-52 elimination, 5 of the 68
-link classes are formally closed. The next research stage is to
-apply the audited structural ranking and reusable exact-proof machinery to the
-remaining 63 classes. The global \(C(13,7,4)=30\) claim remains unauthorized
+audit passes. Together with the class-48, class-50, class-63, and class-67
+certifications and the separately published class-52 elimination, 6 of the 68
+link classes are formally closed in this repository. The next research stage
+is to reconcile any external formal checkpoints against the audited catalog,
+then apply the exact-proof machinery to classes still lacking certification. The global \(C(13,7,4)=30\) claim remains unauthorized
 until the full reduction is closed.

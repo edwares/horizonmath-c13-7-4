@@ -1,0 +1,174 @@
+{
+  "archive_member_count_verified": 8391,
+  "base_repository_commit": "1be82f27031e5a62555ea82e7a75b97d557a65bf",
+  "candidate_formula_audit": {
+    "count": 90,
+    "sha256": "60b744fcc840b227befa3dd51befe836c4ade38c41606015c352d04d7fcfce51",
+    "status": "PASS"
+  },
+  "claim_scope": "class 67 only",
+  "class_index": 67,
+  "closure_auditor_note": "Archived auditor rerun on fresh verifier records; pure PB support and multiplicity lookups memoized without changing mathematical rows or proof checks.",
+  "date_utc": "2026-12-19",
+  "equivalent_logical_coverage": true,
+  "fresh_closure_sha256": "9a81e2842e9d141c0e2b2d45577a2ddfc19e0647848acc76508fd3795f6d0e06",
+  "fresh_profile_verification": {
+    "count": 1100,
+    "sources": [
+      {
+        "count": 121,
+        "manifest_path": "easy-proofs-shard0/verification.manifest.json",
+        "sha256": "1374d8f976cb26a83132cf2e87341b4c4736eb9110858286c04351291fa735e1"
+      },
+      {
+        "count": 121,
+        "manifest_path": "easy-proofs-shard1/verification.manifest.json",
+        "sha256": "1d702aa8a5d8f132191650e9f78d9d2e18003316ebe3923c154e9be917a5f3fc"
+      },
+      {
+        "count": 121,
+        "manifest_path": "easy-proofs-shard2/verification.manifest.json",
+        "sha256": "c1b1aed30d0655029162d8ad0787301241598145884f67fe21dc3a894fa8e5ea"
+      },
+      {
+        "count": 120,
+        "manifest_path": "easy-proofs-shard3/verification.manifest.json",
+        "sha256": "10a414df3d1add24fdd7016f598fdc96cf1aca22383d804e47feb81867d3c035"
+      },
+      {
+        "count": 120,
+        "manifest_path": "easy-proofs-shard4/verification.manifest.json",
+        "sha256": "11c0c17a23acb69859bae5a0dd9e35c6fb37fe5d4a4e59904971c52004ddebad"
+      },
+      {
+        "count": 120,
+        "manifest_path": "easy-proofs-shard5/verification.manifest.json",
+        "sha256": "997667b6a8e80f47fd2f72642177b66ddb25d17d2d0f2df803d2b21f01736162"
+      },
+      {
+        "count": 120,
+        "manifest_path": "easy-proofs-shard6/verification.manifest.json",
+        "sha256": "49473d744ae16e7698686f3ed1d5ce0598d3676a9e99d8269338dd2dd9930954"
+      },
+      {
+        "count": 120,
+        "manifest_path": "easy-proofs-shard7/verification.manifest.json",
+        "sha256": "2a084d03ac912d96269ebe6b14503e0f9570269918c9f88625b2eb68a9f01241"
+      },
+      {
+        "count": 120,
+        "manifest_path": "easy-proofs-shard8/verification.manifest.json",
+        "sha256": "1ba93d42b7491d8682965353dfe2c2ca38297a8d662b05a4ca3e812c62690bb8"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile28/verification.manifest.json",
+        "sha256": "bdaf157fcb40b63a3fd398cbee312e84726d5b71c83dc61df2ec4b22eab462fe"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile29/verification.manifest.json",
+        "sha256": "a0fb5139b8f2778bcd1354d86fd01ca19aa974c3fd5c45f9ce43c5bd0c694168"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile31/verification.manifest.json",
+        "sha256": "dc96805b897fb1cdd40d4e082085c98299e5d5d2dc569ecaea576a7a4dbef80d"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile34/verification.manifest.json",
+        "sha256": "f3121b86a4679a1d6e546302520b9cb09f1676efd91114a99eacf1a57e75f7af"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile302/verification.manifest.json",
+        "sha256": "873d6812a62c9af946f3d355f189d5eee5df44281753f480df193d1a5052878f"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile303/verification.manifest.json",
+        "sha256": "8d53a2c5e5a8b7e2bbca8352c34a4e4585c9d130aea32ac82817332a2df18e21"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile304/verification.manifest.json",
+        "sha256": "11c79c7b8e1bb0d3a257dcd183be42a804b0c0e1fcf72b9c46eacc44c4596e96"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile305/verification.manifest.json",
+        "sha256": "4bbdaa162c1fbed7bbb1a5bef3f2ad1e05b04417da69d33a3d3a3b0023c61f00"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile306/verification.manifest.json",
+        "sha256": "d4dabfc19b19123f07f42a9cae420b70a4af7dc1efc7f4eea9dfebb7ecc39a53"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile307/verification.manifest.json",
+        "sha256": "34e00f30baad2d9e40c0c2ef6ead73c782c9b3ebad8a2815495bb90ec1acea0a"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile308/verification.manifest.json",
+        "sha256": "04647fde6c9d888867e9c0a601e30b59045abde0e315d230ca032a80b67f5af0"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile309/verification.manifest.json",
+        "sha256": "6c0201fde0c2b5112948d992afb7e606c3fd842d7ea908fab2d5568c8ed8e93f"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile806/verification.manifest.json",
+        "sha256": "452a46dd901698960cea473bc06b62df5fbb282cb2006c900775b2f0d00298b6"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile807/verification.manifest.json",
+        "sha256": "1f996ac7dc5a2873bfcad43ea4d4f2145ddf40bfd2557a47df179f6446de35cc"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile808/verification.manifest.json",
+        "sha256": "a1bcbb503e33ec5bec29600cdea09fa833a0d2c75d370692e23acd3f6bd1c1c4"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile809/verification.manifest.json",
+        "sha256": "e3c7a6d8c48f95a160e2d0066f54eddf39fd1672e70df6bd17798e3abc796784"
+      },
+      {
+        "count": 1,
+        "manifest_path": "hard-proofs-profile810/verification.manifest.json",
+        "sha256": "d8b69822e74b2481d2840c7d33934a59a646bbbe8c4f824b074c7a0a5e72c4da"
+      }
+    ],
+    "status": "VERIFIED_UNSAT"
+  },
+  "fresh_root_verification": {
+    "count": 42,
+    "sha256": "c5b5a49488b164b049eace0d6f492842838aafcc18bfaa5012c9022dc895abf9",
+    "status": "VERIFIED_UNSAT"
+  },
+  "original_closure_sha256": "eff0091033f5f8ccbca949ed5fad81c544721317a90404f3ba209916b0756977",
+  "original_verification_manifest_paths_missing_from_archive": [
+    "../proof-work/class67/hard-verification/profile309-replay/verification.manifest.json",
+    "../proof-work/class67/hard-verification/profile808-replay/verification.manifest.json",
+    "../proof-work/class67/hard-verification/profile809-replay/verification.manifest.json",
+    "../proof-work/class67/hard-verification/profile810-replay/verification.manifest.json"
+  ],
+  "root_farkas_exact_audit": {
+    "count": 42,
+    "sha256": "724df0813b4f6eed39c83a6a9201f69dfbb7f849c819442e5d3800e321b328a5",
+    "status": "PASS"
+  },
+  "schema_version": "horizonmath.class67-recovery-replay.v1",
+  "status": "VERIFIED_UNSAT_CLASS_67",
+  "verifier": {
+    "required_flag": "--requireUnsat",
+    "wheel_sha256": "3844f3b416c870f6ef96fc737125e4ec97b6cfd1c4d1726a2bc158626c77b369"
+  }
+}
